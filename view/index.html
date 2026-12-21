@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>A crossword made for you – Crossword Gift</title>
+<title>A crossword made for you – Crossword Gifts</title>
 <meta name="description" content="Someone made you a personalized crossword puzzle. Tap a square and start solving.">
 <meta name="robots" content="noindex">
 <link rel="canonical" href="https://oferaltman11-spec.github.io/personalized-crossword/">
@@ -11,7 +11,7 @@
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <meta name="theme-color" content="#f6f1e7">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="Crossword Gift">
+<meta property="og:site_name" content="Crossword Gifts">
 <meta property="og:title" content="I made you a crossword 🧩">
 <meta property="og:description" content="A personalized crossword puzzle, made just for you. Tap to start solving.">
 <meta property="og:image" content="https://oferaltman11-spec.github.io/personalized-crossword/og.png">
@@ -121,11 +121,11 @@
 <body>
 <div class="wrap" id="app">
   <header class="vbar">
-    <a class="logo" href="../" aria-label="Crossword Gift — make your own"><img src="../icon.png" alt="" width="24" height="24">Crossword Gift</a>
+    <a class="logo" href="../" aria-label="Crossword Gifts — make your own"><img src="../icon.png" alt="" width="24" height="24">Crossword Gifts</a>
     <span class="timer" id="timer" aria-label="Time elapsed" role="timer"></span>
     <button class="ib" id="snd" type="button" aria-pressed="false" aria-label="Sound off" title="Sound"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M17 9l5 6M22 9l-5 6"/></svg></button>
   </header>
-  <div class="banner" id="banner"><span>Made with <b>Crossword Gift</b> — make your own personalized crossword.</span><a class="btn sm acc" href="../">Make yours</a></div>
+  <div class="banner" id="banner"><span>Made with <b>Crossword Gifts</b> — make your own personalized crossword.</span><a class="btn sm acc" href="../">Make yours</a></div>
   <div id="main"><div class="cover" aria-busy="true"><div class="orn">✦</div><p class="kicker">Opening your crossword…</p></div></div>
 </div>
 
@@ -220,7 +220,7 @@ $('snd').addEventListener('click', () => {
   const T = CW.THEMES[P.theme];
   document.documentElement.style.setProperty('--accent', T.accent);
   document.documentElement.style.setProperty('--soft', T.soft);
-  document.title = (P.title || 'A crossword for you') + ' – Crossword Gift';
+  document.title = (P.title || 'A crossword for you') + ' – Crossword Gifts';
   loadProg();
   drawCover();
   // verify payment; fail open on network errors
@@ -233,7 +233,7 @@ $('snd').addEventListener('click', () => {
 })();
 
 function buildPrint(verified) {
-  $('printRoot').innerHTML = CW.printHTML(P, { key: false, watermark: !verified, footer: verified ? '' : 'Made with Crossword Gift' });
+  $('printRoot').innerHTML = CW.printHTML(P, { key: false, watermark: !verified, footer: verified ? '' : 'Made with Crossword Gifts' });
 }
 
 function drawCover() {
@@ -258,7 +258,7 @@ function solveHTML() {
     '<button class="btn sm ghost" id="chkA" type="button">Check puzzle</button><button class="btn sm ghost" id="revA" type="button">Reveal all</button></div>' +
     '<div class="lists"><div><h2>Across</h2><ol id="la"></ol></div><div><h2>Down</h2><ol id="ld"></ol></div></div>' +
     '<div class="printrow"><button class="btn ghost" id="printBtn" type="button">Print this puzzle</button></div>' +
-    '<p class="endnote">Made with Crossword Gift · <a href="../">Make your own</a></p></section>';
+    '<p class="endnote">Made with Crossword Gifts · <a href="../">Make your own</a></p></section>';
 }
 
 function start() {

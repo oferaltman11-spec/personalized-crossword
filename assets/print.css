@@ -1,4 +1,4 @@
-/* Crossword Gift — print layout (shared by creator + viewer). Only active when printing. */
+/* Crossword Gifts — print layout (shared by creator + viewer). Only active when printing. */
 #printRoot { display: none; }
 @media print {
   html, body { background: #fff !important; color: #1f2433 !important; }

@@ -1,4 +1,4 @@
-/* Crossword Gift — shared puzzle engine (layout generator, numbering, rendering, themes).
+/* Crossword Gifts — shared puzzle engine (layout generator, numbering, rendering, themes).
    Used by index.html (creator) and view/index.html (recipient). No dependencies. */
 (function (global) {
   'use strict';

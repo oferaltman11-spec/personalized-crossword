@@ -1,4 +1,4 @@
-# Crossword Gift — personalized crossword puzzle maker
+# Crossword Gifts — personalized crossword puzzle maker
 
 Static site (no build step). Creators type 6–30 answer/clue pairs about someone, the browser builds a
 real interlocking crossword, and they pay $4.99 per puzzle for (1) a playable phone link and (2) a

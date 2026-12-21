@@ -3,30 +3,30 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Personalized Crossword Puzzle Maker – Custom Crossword Gift | Crossword Gift</title>
+<title>Personalized Crossword Puzzle Maker – Custom Crossword Gift | Crossword Gifts</title>
 <meta name="description" content="Make a personalized crossword puzzle about someone you love. Add your own answers and clues, see the grid build instantly, then share a playable phone link and print a beautiful copy with an answer key.">
 <link rel="canonical" href="https://oferaltman11-spec.github.io/personalized-crossword/">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="theme-color" content="#f6f1e7">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="Crossword Gift">
+<meta property="og:site_name" content="Crossword Gifts">
 <meta property="og:url" content="https://oferaltman11-spec.github.io/personalized-crossword/">
-<meta property="og:title" content="Personalized Crossword Puzzle Maker – Crossword Gift">
+<meta property="og:title" content="Personalized Crossword Puzzle Maker – Crossword Gifts">
 <meta property="og:description" content="Turn your inside jokes, dates and places into a custom crossword. Playable on a phone, printable with an answer key.">
 <meta property="og:image" content="https://oferaltman11-spec.github.io/personalized-crossword/og.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Personalized Crossword Puzzle Maker – Crossword Gift">
+<meta name="twitter:title" content="Personalized Crossword Puzzle Maker – Crossword Gifts">
 <meta name="twitter:description" content="Turn your inside jokes, dates and places into a custom crossword gift.">
 <meta name="twitter:image" content="https://oferaltman11-spec.github.io/personalized-crossword/og.png">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@graph": [
-    { "@type": "WebSite", "name": "Crossword Gift", "url": "https://oferaltman11-spec.github.io/personalized-crossword/" },
+    { "@type": "WebSite", "name": "Crossword Gifts", "url": "https://oferaltman11-spec.github.io/personalized-crossword/" },
     {
       "@type": "WebApplication",
-      "name": "Crossword Gift – Personalized Crossword Puzzle Maker",
+      "name": "Crossword Gifts – Personalized Crossword Puzzle Maker",
       "url": "https://oferaltman11-spec.github.io/personalized-crossword/",
       "applicationCategory": "EntertainmentApplication",
       "operatingSystem": "Any (runs in your web browser)",
@@ -260,7 +260,7 @@
 <body>
 <div class="wrap">
   <header class="top">
-    <a class="logo" href="./" aria-label="Crossword Gift home"><img src="icon.png" alt="" width="30" height="30">Crossword Gift</a>
+    <a class="logo" href="./" aria-label="Crossword Gifts home"><img src="icon.png" alt="" width="30" height="30">Crossword Gifts</a>
     <nav class="nav" aria-label="Main">
       <a class="hide-s" href="#how">How it works</a>
       <a class="hide-s" href="#ideas">Clue ideas</a>
@@ -347,7 +347,7 @@
 
   <main class="content">
     <h2 id="how">How to make a personalized crossword puzzle</h2>
-    <p>Crossword Gift is a crossword puzzle maker built for gifts rather than newspapers. Instead of dictionary words, your grid is filled with the things only the two of you know: the street you first lived on, the dog’s full name, the song from the road trip.</p>
+    <p>Crossword Gifts is a crossword puzzle maker built for gifts rather than newspapers. Instead of dictionary words, your grid is filled with the things only the two of you know: the street you first lived on, the dog’s full name, the song from the road trip.</p>
     <div class="steps3">
       <div><b>1. Write your answers</b><p>Choose an occasion, give it a title and type 6–30 answers with a clue each. The grid builds itself as you type.</p></div>
       <div><b>2. Shape the grid</b><p>Hit Shuffle layout to try new arrangements. We test hundreds of layouts and keep the most compact, well-connected one.</p></div>
@@ -395,8 +395,8 @@
   </main>
 
   <footer class="foot">
-    <div><a href="pricing/">Pricing</a><a href="privacy/">Privacy</a><a href="terms/">Terms</a><a href="mailto:riggedwheel@yahoo.com">Contact</a></div>
-    <p>© Crossword Gift. Made for people who say it better with clues.</p>
+    <div><a href="pricing/">Pricing</a><a href="privacy/">Privacy</a><a href="terms/">Terms</a><a href="mailto:mosaicstudiosinfo@yahoo.com">Contact</a></div>
+    <p>© Crossword Gifts. Made for people who say it better with clues.</p>
   </footer>
 </div>
 
@@ -438,7 +438,7 @@
 const SITE = 'crossword';                       // sent to the Worker
 const API = 'https://wheel-access.riggewheel.workers.dev';
 const LINKS = { gift: 'https://buy.stripe.com/14A6oH6UIdsxdh16O27IY0h' };     // Stripe payment link ($4.99 per puzzle), filled in by the COO
-const SUPPORT = 'riggedwheel@yahoo.com';
+const SUPPORT = 'mosaicstudiosinfo@yahoo.com';
 
 /* ---- paywall client (from _platform/paywall-client.js) ---- */
 function isMockPay() { try { return new URLSearchParams(location.search).get('mockpay') === '1'; } catch (e) { return false; } }
@@ -671,7 +671,7 @@ function refreshPaid() {
 function buildPrint() {
   if (!P || !P.words.length) { $('printRoot').innerHTML = ''; return; }
   const paid = document.body.classList.contains('paid');
-  $('printRoot').innerHTML = CW.printHTML(P, { key: paid, watermark: !paid, paper: state.paper, footer: paid ? '' : 'Preview — get the print-ready version at Crossword Gift' });
+  $('printRoot').innerHTML = CW.printHTML(P, { key: paid, watermark: !paid, paper: state.paper, footer: paid ? '' : 'Preview — get the print-ready version at Crossword Gifts' });
 }
 window.addEventListener('beforeprint', buildPrint);
 
