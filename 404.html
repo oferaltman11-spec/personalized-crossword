@@ -10,5 +10,5 @@ a{display:inline-block;margin-top:1rem;background:#8a2f3c;color:#fff;text-decora
 <h1>This square is empty</h1><p>We couldn’t find that page. If you opened a puzzle link, make sure the whole link was copied.</p>
 <a id="home" href="./">Make a personalized crossword</a></main>
 <script>/* GitHub Pages serves this at any path: point home at the site root (first path segment on *.github.io) */
-(function(){var p=location.pathname.split('/').filter(Boolean);var root=location.hostname.endsWith('github.io')&&p.length?'/'+p[0]+'/':'/';document.getElementById('home').href=root;})();</script>
+(function(){var p=location.pathname.split('/').filter(Boolean);var root=(location.hostname.endsWith('github.io')||/(^|\.)mosaicstudioshq\.com$/.test(location.hostname))&&p.length?'/'+p[0]+'/':'/';document.getElementById('home').href=root;})();</script>
 </body></html>

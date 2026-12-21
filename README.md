@@ -4,7 +4,7 @@ Static site (no build step). Creators type 6–30 answer/clue pairs about someon
 real interlocking crossword, and they pay $4.99 per puzzle for (1) a playable phone link and (2) a
 print/PDF layout with an answer key. Paywall model B (pay per creation) from `../SPEC.md`.
 
-Live target: https://oferaltman11-spec.github.io/personalized-crossword/ (GitHub Pages project subfolder)
+Live target: https://mosaicstudioshq.com/personalized-crossword/ (GitHub Pages project subfolder)
 
 ## Files
 - `index.html` — maker: themes, title/dedication/from, word rows (+ paste list), live watermarked preview,
@@ -26,7 +26,7 @@ const LINKS = { gift: 'TODO_STRIPE_GIFT' };   // $4.99 one-time Stripe Payment L
 While `LINKS.gift` starts with `TODO`, checkout shows a "Checkout opens soon" toast.
 
 Stripe Payment Link settings: one-time $4.99 USD, after payment redirect to
-`https://oferaltman11-spec.github.io/personalized-crossword/?session_id={CHECKOUT_SESSION_ID}`.
+`https://mosaicstudioshq.com/personalized-crossword/?session_id={CHECKOUT_SESSION_ID}`.
 The site appends `?client_reference_id=<h>` (h = first 16 hex of SHA-256 of the `g` string).
 The Worker's `POST /gift {session_id, h, site}` must check the session is paid and its
 `client_reference_id === h`.
@@ -47,5 +47,5 @@ Serve the parent folder: `cd /home/claude/sites && python3 -m http.server 8000`,
 
 ## Deploy
 Push the folder contents to the repo root and enable GitHub Pages. `_qa/` is git-ignored. If a custom
-domain is added later, search-replace `https://oferaltman11-spec.github.io/personalized-crossword`
+domain is added later, search-replace `https://mosaicstudioshq.com/personalized-crossword`
 (canonical, og, JSON-LD, sitemap, robots) and add a CNAME. All other links are relative.
