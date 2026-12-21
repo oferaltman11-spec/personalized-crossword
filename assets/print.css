@@ -1,0 +1,26 @@
+/* Crossword Gift — print layout (shared by creator + viewer). Only active when printing. */
+#printRoot { display: none; }
+@media print {
+  html, body { background: #fff !important; color: #1f2433 !important; }
+  body > *:not(#printRoot) { display: none !important; }
+  #printRoot { display: block !important; font-family: 'Jost', Helvetica, Arial, sans-serif; color: #1f2433; }
+  .pr-page { position: relative; page-break-after: always; break-after: page; padding: 0; }
+  .pr-page:last-of-type { page-break-after: auto; break-after: auto; }
+  .pr-head { text-align: center; margin: 0 0 6mm; }
+  .pr-orn { font-size: 20pt; line-height: 1; margin-bottom: 2mm; }
+  .pr-head h1 { font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 27pt; line-height: 1.05; margin: 0; }
+  .pr-ded { font-family: 'Cormorant Garamond', Georgia, serif; font-style: italic; font-size: 12.5pt; max-width: 140mm; margin: 2.5mm auto 0; line-height: 1.3; }
+  .pr-from { font-size: 9pt; letter-spacing: .16em; text-transform: uppercase; margin: 2mm 0 0; color: #5a5f6e; }
+  .pr-grid { margin: 0 auto 7mm; color: #1f2433; }
+  .pr-grid svg { width: 100%; height: 100%; display: block; }
+  .pr-clues { display: grid; grid-template-columns: 1fr 1fr; gap: 8mm; font-size: 9.6pt; line-height: 1.38; }
+  .pr-clues h2 { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 14pt; font-weight: 600; margin: 0 0 1.5mm; border-bottom: .3mm solid #c9bda6; padding-bottom: 1mm; }
+  .pr-clues ol { list-style: none; margin: 0; padding: 0; }
+  .pr-clues li { margin: 0 0 1.3mm; break-inside: avoid; page-break-inside: avoid; padding-left: 6mm; text-indent: -6mm; }
+  .pr-clues li b { display: inline-block; min-width: 6mm; text-indent: 0; font-weight: 600; }
+  .pr-clues .enum { color: #6b6f7c; font-size: 8.6pt; }
+  .pr-ans li { letter-spacing: .06em; }
+  .pr-foot { margin-top: 6mm; text-align: center; font-size: 7.5pt; color: #8a8d97; letter-spacing: .08em; }
+  .pr-wm { position: fixed; inset: 0; display: flex; flex-direction: column; justify-content: space-around; align-items: center; pointer-events: none; z-index: 9; }
+  .pr-wm span { transform: rotate(-30deg); font: 600 58pt 'Jost', Helvetica, sans-serif; letter-spacing: .1em; color: rgba(138, 47, 60, .16); white-space: nowrap; }
+}

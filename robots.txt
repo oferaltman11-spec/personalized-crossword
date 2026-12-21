@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://oferaltman11-spec.github.io/personalized-crossword/sitemap.xml
